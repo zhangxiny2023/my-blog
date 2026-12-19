@@ -7,7 +7,7 @@ sticky: null
 tags: ["niagara extende script","hgst and WD 18T clearsmart"]
 categories: ["hgst,niagara,sicript "]
 description: "new version of niagara extend script v1.3"
-image: "/images/niagara-modifymodel.jpg"
+image: "/images/wuh721818-cleartime.jpg"
 ---
 new function about extend script version v1.3 at 2026.12.15----
 ---------------------------------------------------------------------
